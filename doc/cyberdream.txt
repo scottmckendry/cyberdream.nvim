@@ -390,6 +390,7 @@ COMMUNITY INTEGRATIONS                     *cyberdream-community-integrations*
 Cyberdream is also integrated into these third-party projects:
 
 - **Bruno**
+- **OpenCode Desktop**
 - **Proxelar**
 
 
