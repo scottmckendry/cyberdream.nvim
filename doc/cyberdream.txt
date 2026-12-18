@@ -256,6 +256,7 @@ Mostly terminal themes and a few other goodies!
 - **Alacritty**
 - **Base16/Stylix**
 - **Dux**
+- **eza**
 - **Fish**
 - **Foot**
 - **Ghostty**
