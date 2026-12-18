@@ -12,6 +12,7 @@ M.extras = {
     btop = { extension = "theme", name = "btop" },
     delta = { extension = "gitconfig", name = "delta" },
     dux = { extension = "json", name = "dux" },
+    eza = { extension = "yml", name = "eza" },
     fish = { extension = "theme", name = "fish" },
     foot = { extension = "ini", name = "foot" },
     ghostty = { extension = nil, name = "ghostty" },
