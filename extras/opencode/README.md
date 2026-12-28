@@ -1,6 +1,6 @@
 # Cyberdream Opencode Theme
 
-This directory contains the **Cyberdream** theme for [opencode](https://opencode.ai), auto-generated in the opencode theme JSON format.
+This directory contains the **Cyberdream** theme for [opencode](https://opencode.ai), auto-generated in the opencode v2 theme JSON format.
 
 ## Usage
 
@@ -24,12 +24,14 @@ cp cyberdream.json .opencode/themes/
 
 ### 2. Set the Theme in Your Config
 
-Add or update your `opencode.json` config:
+Add or update your `~/.config/opencode/cli.json` config:
 
 ```json
 {
-  "$schema": "https://opencode.ai/config.json",
-  "theme": "cyberdream"
+  "theme": {
+    "name": "cyberdream",
+    "mode": "system"
+  }
 }
 ```
 
