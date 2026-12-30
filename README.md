@@ -76,7 +76,7 @@
 | [kubectl.nvim](https://github.com/ramilito/kubectl.nvim)                              | [kubectl](lua/cyberdream/extensions/kubectl.lua)                       |
 | [lazy.nvim](https://github.com/folke/lazy.nvim)                                       | [lazy](lua/cyberdream/extensions/lazy.lua)                             |
 | [leap.nvim](https://github.com/ggandor/leap.nvim)                                     | [leap](lua/cyberdream/extensions/leap.lua)                             |
-| [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim)                          | [lualine](lua/cyberdream/extensions/lualine.lua)                       |
+| [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim)                          | [lualine](lua/lualine/themes/cyberdream.lua)                           |
 | [markview.nvim](https://github.com/OXY2DEV/markview.nvim)                             | [markview](lua/cyberdream/extensions/markview.lua)                     |
 | [mini.nvim](https://github.com/echasnovski/mini.nvim)                                 | [mini](lua/cyberdream/extensions/mini.lua)                             |
 | [noice.nvim](https://github.com/folke/noice.nvim)                                     | [noice](lua/cyberdream/extensions/noice.lua)                           |
